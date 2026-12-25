@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+
+    <FleckDef ParentName="FleckBase_Thrown">
+        <defName>BGM_SporePuff</defName>
+        <graphicData>
+            <texPath>Things/Mote/Smoke</texPath>
+            <renderInstanced>true</renderInstanced>
+            <color>(190, 255, 153)</color>
+        </graphicData>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <fadeInTime>0.50</fadeInTime>
+        <solidTime>6</solidTime>
+        <fadeOutTime>3.2</fadeOutTime>
+        <growthRate>0.005</growthRate>
+    </FleckDef>
+
+</Defs>

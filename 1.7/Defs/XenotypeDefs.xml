@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+
+    <XenotypeDef Name="BGM_BaseMush" Abstract="True">
+        <inheritable>false</inheritable>
+        <iconPath>UI/Xenotype/Mushkin</iconPath>
+        <genes>
+            <li>Nearsighted</li>
+            <li>Beard_NoBeardOnly</li>
+			<li>Hair_BaldOnly</li>
+            <li>DarkVision</li>
+            <li>StrongStomach</li>
+            <li>RobustDigestion</li>
+            <li>Instability_Mild</li>
+			<li>Beauty_Ugly</li>
+			<li>MoveSpeed_Quick</li>
+			<li>MinTemp_SmallDecrease</li>
+            <li>ToxicEnvironmentResistance_Partial</li>
+            <li>AptitudeTerrible_Plants</li>
+			<li>AptitudePoor_Cooking</li>
+			<li>AptitudeTerrible_Medical</li>
+        </genes>
+    </XenotypeDef>
+
+    <XenotypeDef ParentName="BGM_BaseMush">
+        <defName>BGS_Spiderfolk</defName>
+        <label>spiderfolk</label>
+        <description>Science went wrong with the creation of the spiderfolk. Exiled geneticists from the edge of the inner core sought to make the next ytakkin or pigskin, the next perfect mixture of human and beast. Developing a machine to instantly merge two creatures on a genetic and cellular level they experimented on prisoners with the only local beast they could easily acquire, the native giant spider. \n\nOnly some of those experimented on survived, most ending up as Cronenberg-like combinations of spider and human features that died within minutes to hours. Those successful test subjects that did survive managed to thrive, even using their specialized bodies to slay their captors and creators and take over the colony. \n\nAs a result of their creation, their genetics are not perfectly stable, resulting in shorter lifespans and higher risk of physical and mental ailments.
+</description>
+        <descriptionShort>Spiderfolk are humans merged with spiders via ultratech technology. They can produce webbing, have a venemous bite, but have shorter lifespans and other issues due to their unstable genetics.</descriptionShort>
+        <combatPowerFactor>1.5</combatPowerFactor>
+	    <doubleXenotypeChances>
+			<Pigskin>0.05</Pigskin>
+			<Impid>0.05</Impid>
+			<Yttakin>0.05</Yttakin>
+			<Neanderthal>0.05</Neanderthal>
+			<Waster>0.05</Waster>
+			<Dirtmole>0.05</Dirtmole>
+		</doubleXenotypeChances>
+        <genes>
+            <li>BGM_BaseCap</li>
+            <!-- Fungal symbiosis -->
+        </genes>
+    </XenotypeDef>
+	
+</Defs>

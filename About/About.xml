@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<ModMetaData>
+	<name>Genetics! Spiderfolk</name>
+	<author>The Biomes! Mod Team</author>
+	<supportedVersions>
+		<li>1.7</li>
+	</supportedVersions>
+	<packageId>BiomesTeam.GeneticsSpiderfolk</packageId>
+	<modDependencies>
+		<li>
+		  <packageId>brrainz.harmony</packageId>
+		  <displayName>Harmony</displayName>
+		  <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+		  <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+		</li> 
+		<!-- <li> -->
+			<!-- <packageId>BiomesTeam.BiomesCore</packageId> -->
+			<!-- <displayName>Biomes! Core</displayName> -->
+			<!-- <steamWorkshopUrl>steam://url/CommunityFilePage/2038000893</steamWorkshopUrl> -->
+		<!-- </li> -->
+		<li>
+			<packageId>ludeon.rimworld.biotech</packageId>
+			<displayName>Biotech [Official DLC]</displayName>
+		</li>
+		<li>
+			<packageId>BiomesTeam.CoreFramework</packageId>
+			<displayName>BMT Framework</displayName>
+			<!-- To-Do: Added steam link -->
+			<steamWorkshopUrl>steam://url/CommunityFilePage/3709492514</steamWorkshopUrl>
+			<downloadUrl>https://github.com/biomes-team/BiomesFramework/releases</downloadUrl>
+		</li>
+	</modDependencies>
+	<loadAfter>
+		<li>Ludeon.RimWorld</li>
+		<li>Ludeon.RimWorld.Royalty</li>
+		<li>Ludeon.RimWorld.Ideology</li>
+		<li>Ludeon.RimWorld.Biotech</li>
+		<li>brrainz.harmony</li>
+		<li>BiomesTeam.CoreFramework</li>
+	</loadAfter>
+	<description>The second of a series centered around adding new xenotypes and improving vanilla xenotypes by the Biomes! mod team.
+
+Arachnids are everywhere on both Earth and the Rim, and now they're in your colony too with Genetics! Spiderfolk. Science has gone terrifyingly wrong with these people, merging human and spider in a way mere genetic manipulation never could. Despite their horrific forms, they can still be of use. With abilities ranging from producing webs to a paralytic bite, they can suit many different roles. 
+
+Like most xenotypes, the Spiderfolk come with positive and negative traits for both the sake of balance and metabolism!
+
+Safe to add, not safe to remove.
+Requires Harmony and the Biotech DLC.
+	</description>
+</ModMetaData>
